@@ -2,6 +2,7 @@ const projects = [
   {
     id: "pokeLog",
     name: "포케로그",
+    kind: "웹 서비스",
     period_start: "2026-06-29",
     period_end: "운영중",
     src: "/project/pokeLog",
@@ -22,6 +23,7 @@ const projects = [
   {
     id: "ddibuLog",
     name: "띠부로그",
+    kind: "웹 서비스 · 모바일 앱",
     period_start: "2025-12-01",
     period_end: "운영중",
     src: "/project/ddibuLog",
@@ -47,6 +49,7 @@ const projects = [
   {
     id: "i18n-manage-tool",
     name: "국제화 관리 툴",
+    kind: "데스크톱 앱",
     period_start: "2023-12-14",
     period_end: "2023-12-27",
     src: "/project/i18n-manage-tool",
@@ -62,6 +65,7 @@ const projects = [
   {
     id: "aurora",
     name: "Aurora",
+    kind: "개발 도구",
     period_start: "2023-05-09",
     period_end: "2023-05-23 (중단)",
     src: "/project/aurora",
@@ -74,6 +78,7 @@ const projects = [
   {
     id: "pickMem",
     name: "PickTheMoment",
+    kind: "웹 서비스",
     period_start: "2022-03-07",
     period_end: "2022-04-18",
     src: "/project/pickMem",
@@ -87,6 +92,7 @@ const projects = [
   {
     id: "lyricsPlayer",
     name: "LyricsPlayer",
+    kind: "웹 서비스",
     period_start: "2021-12-23",
     period_end: "2022-03-05",
     src: "/project/lyricsPlayer",
@@ -102,6 +108,7 @@ const projects = [
   {
     id: "itub",
     name: "I-Tub",
+    kind: "IoT · 웹 · 앱",
     period_start: "2020-04-20",
     period_end: "2020-06-25",
     src: "/project/itub",
@@ -117,6 +124,7 @@ const projects = [
   {
     id: "cafi",
     name: "카피",
+    kind: "IoT · 웹 · 앱",
     period_start: "2019-11-18",
     period_end: "2019-12-09",
     src: "/project/cafi",
@@ -132,6 +140,7 @@ const projects = [
   {
     id: "match",
     name: "매치메이커",
+    kind: "Android 앱",
     period_start: "2017-10-02",
     period_end: "2017-10-20",
     src: "/project/match",
