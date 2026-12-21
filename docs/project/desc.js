@@ -36,6 +36,11 @@ const projects = [
     ],
     github: "",
     link: "https://ddibu-log.daein.dev",
+    app: {
+      released: "2026-11-10",
+      ios: "https://apps.apple.com/kr/app/id6830094267",
+      android: "https://play.google.com/store/apps/details?id=com.ddibulog.app",
+    },
   },
   {
     id: "i18n-manage-tool",
