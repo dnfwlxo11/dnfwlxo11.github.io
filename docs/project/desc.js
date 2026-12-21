@@ -31,6 +31,8 @@ const projects = [
     stack: [
       { name: "Nuxt4", type: "front" },
       { name: "TypeScript", type: "lang" },
+      { name: "Nuxt Server (Nitro)", type: "back" },
+      { name: "PostgreSQL", type: "db" },
       { name: "Supabase", type: "db" },
       { name: "Cloudflare Workers", type: "back" },
     ],
